@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quiz Master"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp" />
+
+    <Button
+        android:id="@+id/btn_start_quiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start General Quiz"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_location_quiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Location-based Quiz (GPS)"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_current_affairs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Current Affairs Quiz"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_leaderboard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Leaderboard"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_download_packs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sync Questions from API"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_set_reminder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Daily Quiz Reminder"
+        android:layout_marginBottom="30dp" />
+    <Button
+        android:id="@+id/btn_view_reminders"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Scheduled Reminders"
+        android:layout_marginBottom="12dp"
+        android:backgroundTint="#4CAF50" />
+
+    <Button
+        android:id="@+id/btn_logout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:backgroundTint="#F44336"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
